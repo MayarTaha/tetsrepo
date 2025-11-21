@@ -1,0 +1,6 @@
+@tetsrepo_HostAddress = http://localhost:5186
+
+GET {{tetsrepo_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

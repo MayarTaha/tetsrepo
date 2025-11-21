@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.13.35931.197 d17.13
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "tetsrepo", "tetsrepo\tetsrepo.csproj", "{4584FBE1-0EFA-4F0C-8973-9DFF5B0C4805}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{4584FBE1-0EFA-4F0C-8973-9DFF5B0C4805}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{4584FBE1-0EFA-4F0C-8973-9DFF5B0C4805}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{4584FBE1-0EFA-4F0C-8973-9DFF5B0C4805}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{4584FBE1-0EFA-4F0C-8973-9DFF5B0C4805}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {3DCF1394-846D-4BE4-B899-1C97508C9B45}
+	EndGlobalSection
+EndGlobal
